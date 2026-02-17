@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Topsis-Nikhil-102317179"
+version = "0.0.0"
+authors = [
+  { name="Nikhil", email="nikhil159agg@gmail.com" }
+]
+description = "A Python implementation of TOPSIS method"
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.8"
+dependencies = [
+    "pandas",
+    "numpy"
+]
+
+[project.scripts]
+topsis = "TopsisNikhil102317179.topsis:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
